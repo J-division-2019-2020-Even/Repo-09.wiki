@@ -1,0 +1,58 @@
+Welcome to the Repo-09 wiki!
+
+# 1.Problem Definition
+
+### Need Statement : 
+Annapoorna catering services wants an automatic food catering bot for a wedding function due to shortage of labours.
+
+
+
+##                  Question and Answer
+
+Question                                | Answer                   | Objective/Function/Constraint
+----------------------------------------|--------------------------|------------------------------
+1.Should the bot be manual or automatic?|The bot should be automatic|Objective        
+2.Should the bot be fixed or portable?  |The bot should be portable|Objective
+3.What will be the cost of the bot?|The budget should not exceed Rs.4000|Constraint
+4.What will be the size of the bot?|Size of the bot is 1.5 ft * 1.5 ft * 2 ft|Constraint
+5.Which type of food item will the bot serve?|The bot will serve solid food items|Objective
+6.What others features are expected?|*  It should indicate after each serve.* * Dispensing the required quantity of food. * Sense the plate.|Function
+7.How many varieties of food items can it serve?|The bot can serve minimum 2 varieties of food|Constraint
+8.How will the bot know about the quantity of food required?|The bot is provided with proper choices to choose between|Function
+9.For how much time can the bot work continuously?|It should work for 3 hours continuously.|Constraint
+10.Is there any storage facility provided by the bot?|Yes|Function
+
+
+## 1.2 Basic Survey and requirements
+Observation from surveys        | Requirements
+--------------------------------|-------------
+1.Cost|The bot should be built within the given budget.
+2.No. of food items served|It should serve a minimum of 2 food items
+3.Bot size|The bot should be of lesser weight and portable.
+4.Materials used for storage|Materials must be non-toxic and light weight. 
+
+
+## 1.3 Identifying Client's Objectives
+
+_Step 1:_ Prepare a list of design objectives.
+
+Sl.No|Objectives
+-----|----------
+01|Bot should be automatic
+02|Should be able to serve solid food items
+03|Should be portable
+04|Must be clean and hygienic
+
+### _Problem definition version 1.1_ : Design a portable automatic catering bot, which is clean and hygienic and is able to serve solid food items.
+
+## 1.4 Identify constraints
+_Step 1_: Prepare a list of design constraints.
+
+Sl.No|Constraints
+-----|-----------
+01| Dimensions 1.5 ft * 1.5 ft * 2 ft
+02| Budget is Rs.4000
+03| It should serve minimum 2 variety of food
+04| Materials used should be of light weight
+
+### _Problem definition version 1.2_ : Design a portable automatic catering bot, which is clean and hygienic and is able to serve solid food items.
