@@ -15,6 +15,7 @@ The catering service is facing shortage of labours for serving food for a weddin
 
 Arduino is a single-board microcontroller meant to make the application more accessible which are interactive objects and its surroundings. 
 
+![](https://static.generation-robots.com/6570-thickbox_default/arduino-mega-2560-rev-3-board.jpg)
 
 Dispenser : A dispenser is an automatic machine or container which is designed to release a specific amount of something.
 Example : Water dispenser 
