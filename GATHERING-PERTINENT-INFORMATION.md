@@ -46,8 +46,7 @@ The dispenser can be freestanding on the ground, and taps water from an existing
 * While most use metal spirals, vending machines that dispense beverages like coffee and tea must instead use plastic containers to house their products.
 
 **working mechanism of robotic arm[2]**
-
-
+![](https://cdn1.vectorstock.com/i/1000x1000/50/55/robotic-arm-set-vector-22775055.jpg)
 * A typical robotic arm is made up of seven metal segments, joined by six joints. 
 * The computer controls the robot by rotating individual step motors connected to each joint. stepper motors move in exact increments. This allows the computer to move the arm very precisely, repeating exactly the same movement over and over again.
 * The robot uses motion sensors to make sure it moves just the right amount.
