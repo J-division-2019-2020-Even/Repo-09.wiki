@@ -16,7 +16,7 @@ Question                                | Answer                   | Objective/F
 3.What will be the cost of the bot?|The budget should not exceed Rs.4000|Constraint
 4.What will be the size of the bot?|Size of the bot is 1.5 ft * 1.5 ft * 2 ft|Constraint
 5.Which type of food item will the bot serve?|The bot will serve solid food items|Objective
-6.What others features are expected?|*  It should indicate after each serve.* * Dispensing the required quantity of food. * Sense the plate.|Function
+6.What others features are expected?|*  It should indicate after each serve. * Dispensing the required quantity of food. * Sense the plate.|Function
 7.How many varieties of food items can it serve?|The bot can serve minimum 2 varieties of food|Constraint
 8.How will the bot know about the quantity of food required?|The bot is provided with proper choices to choose between|Function
 9.For how much time can the bot work continuously?|It should work for 3 hours continuously.|Constraint
@@ -62,7 +62,6 @@ _Step 1_:Prepare a list of design functions.
 
 Sl.No|Functions
 -----|-----------
-01|Sense the plate in which the food is served.
+01|Sense the plate in which the food is to be served.
 02|Dispensing required quantity of food.
 03|Indication after completion.
-04|
