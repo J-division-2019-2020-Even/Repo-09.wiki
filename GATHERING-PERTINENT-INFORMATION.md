@@ -53,7 +53,31 @@ The dispenser can be freestanding on the ground, and taps water from an existing
 * The robotic arm's job is to move an end effector from place to place. The  outfit of robotic arms can be designed with different kinds of end effectors to perform suitable tasks. One common end effector is a simplified version of the hand, which can grasp and carry different objects.
 * Robotic hands often have built-in pressure sensors that tell the computer how hard the robot is gripping a particular object. This keeps the robot from dropping or breaking whatever it's carrying.
 
+       Table 1:Information collected by various sources
+**SL.NO**|**Components/Parts used**|Mechanism/ Working principle identified|Link
+---------|-------------------------|---------------------------------------|----
+1 | Arduino UNO | Programing the task to be performed |https://www.watelectronics.com/arduino-uno-board-tutorial-and-its-applications/ 
+2 | motion sensor| Move the bot to right amount |  https://science.howstuffworks.com/robot2.htm
+3 | keypad | Get input from user | https://electronics.howstuffworks.com/gadgets/other-gadgets/vending-machine-pictures.htm
+4 | Electromagnets | Differentiate and identify coins inserted | https://electronics.howstuffworks.com/gadgets/other-gadgets/vending-machine-pictures.htm
+5 | container/metal spirals | Store the food | http://www.madehow.com/Volume-7/Vending-Machine.html
+6 | nuts and bolts | Join the parts together | https://www.edgefx.in/how-to-make-robotic-arm-along-working/
+7 | stepper motor | Movement of the robotic arm in precise angular increaments. |  https://science.howstuffworks.com/robot2.htm
+8 | buzzer | Indication after completion | https://electronics.howstuffworks.com/gadgets/other-gadgets/vending-machine-pictures.htm
+9 | optical scanners | Scan the bill and check it's authenticity | https://electronics.howstuffworks.com/gadgets/other-gadgets/vending-machine-pictures.htm
+10| connecting cables | Make electrical connections required | https://howtomechatronics.com/projects/diy-vending-machine-arduino-based-mechatronics-project/
+11| pressure sensors | Keep the bot from dropping the item it is carrying |  https://science.howstuffworks.com/robot2.htm
 ### REFERENCES:
 [1]  https://electronics.howstuffworks.com/gadgets/other-gadgets/vending-machine-pictures.htm
 
 [2]  https://science.howstuffworks.com/robot2.htm
+
+ * http://www.madehow.com/Volume-7/Vending-Machine.html
+
+ * https://clr.es/blog/en/components-for-vending-machines/
+
+ * https://www.edgefx.in/how-to-make-robotic-arm-along-working/
+
+DIY PROJECT REFERENCE
+
+ * https://howtomechatronics.com/projects/diy-vending-machine-arduino-based-mechatronics-project/
