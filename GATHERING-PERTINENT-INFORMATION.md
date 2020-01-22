@@ -27,13 +27,15 @@ Example : Water dispenser
 The dispenser can be freestanding on the ground, and taps water from an existing water line. The water is dispensed by the user by turning a knob or pressing a button, which sends a stream of water until the knob or button is released. The water is sent in an arched formation to make 
 
 
-**Working mechanism of a vending machine:**
+**Working mechanism of a vending machine:**[1]
 
-* Several small parts work together with the main computer to make the vending machine what it is today.
+![](https://cdn4.vectorstock.com/i/1000x1000/37/08/vending-machine-with-no-drinks-vector-13183708.jpg)
 
-* The keypad is not only the vending machine’s main input device but also the home for its central computer. When you press a key combination on the pad, it tells the central computer what it should do next.
+* Many small parts work together with the main computer to make the vending machine work properly.
 
-* When you use a bill, it goes through a validator . A treadmill-like path pulls your bill into the vending machine and through the optical scanners. Each optical scanner is a small camera that takes pictures of your bill. These pictures are then sent to the main computer, which runs a program looking for specific markers of worth and authenticity.
+* The keypad is used in the vending machine’s main input device which also acts as the home for its central computer. When you press a key combination on the pad, it tells the central computer what task it has to perform immediately.
+
+* When a bill is used, it goes through a validator. A treadmill-like path pulls your bill through the optical scanners into the vending machine. Each optical scanner is a small camera that takes pictures of the bill. These pictures are then sent to the main computer, which runs a program looking for specific markers of worth and authenticity.
 
 * Different coins affect the electromagnets differently due to their metal composition and thickness. This is how the vending machine figures out if you're using a quarter, dime, nickel, penny or even a plastic coin. Many newer vending machines also allow for purchase through credit card.
 
@@ -43,3 +45,16 @@ The dispenser can be freestanding on the ground, and taps water from an existing
 
 * While most use metal spirals, vending machines that dispense beverages like coffee and tea must instead use plastic containers to house their products.
 
+**working mechanism of robotic arm[2]**
+
+
+* A typical robotic arm is made up of seven metal segments, joined by six joints. 
+* The computer controls the robot by rotating individual step motors connected to each joint. stepper motors move in exact increments. This allows the computer to move the arm very precisely, repeating exactly the same movement over and over again.
+* The robot uses motion sensors to make sure it moves just the right amount.
+* The robotic arm's job is to move an end effector from place to place. The  outfit of robotic arms can be designed with different kinds of end effectors to perform suitable tasks. One common end effector is a simplified version of the hand, which can grasp and carry different objects.
+* Robotic hands often have built-in pressure sensors that tell the computer how hard the robot is gripping a particular object. This keeps the robot from dropping or breaking whatever it's carrying.
+
+### REFERENCES:
+[1]  https://electronics.howstuffworks.com/gadgets/other-gadgets/vending-machine-pictures.htm
+
+[2]  https://science.howstuffworks.com/robot2.htm
