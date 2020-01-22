@@ -72,5 +72,5 @@ Sl.No|Functions
 06|Battery operated bot.
 
 ### _Problem Definition Version 1.3_ : 
-Design a portable automatic catering bot, which is clean and hygienic and is able to serve solid food items.The bot should be small with (1.5 * 1.5 * 2) ft dimensions, should be light weight and should serve minimum 2 variety of food and the budget should not exceed Rs.4000/-. The bot should store the food in a right place , should sense the plate in which is has to serve and dispense the required quantity of food ,and after serving it has to give an indicator that the food is served.
+Design a portable automatic catering bot, which is clean and hygienic and is able to serve solid food items.The bot should be small with (1.5 * 1.5 * 2) ft dimensions, should be light weight and should serve minimum 2 variety of food and the budget should not exceed Rs.4000/-. The bot should store the food in a right place , should sense the plate in which is has to serve and dispense the required quantity of food ,and after serving it has to give an indication.
 
