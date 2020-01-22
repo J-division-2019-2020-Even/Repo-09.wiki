@@ -19,6 +19,7 @@ Arduino is a single-board microcontroller meant to make the application more acc
 
 Example : Water dispenser 
 
-![image](https://i.ebayimg.com/images/g/OboAAOSw5ZpdVCEK/s-l400.jpg = 250*)
-The dispenser can be freestanding on the ground, and taps water from an existing water line. The water is dispensed by the user by turning a knob or pressing a button, which sends a stream of water until the knob or button is released. The water is sent in an arched formation to make
+![](https://i.ebayimg.com/images/g/OboAAOSw5ZpdVCEK/s-l400.jpg)
+
+The dispenser can be freestanding on the ground, and taps water from an existing water line. The water is dispensed by the user by turning a knob or pressing a button, which sends a stream of water until the knob or button is released. The water is sent in an arched formation to make 
 
