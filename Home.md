@@ -50,9 +50,19 @@ _Step 1_: Prepare a list of design constraints.
 
 Sl.No|Constraints
 -----|-----------
-01| Dimensions 1.5 ft * 1.5 ft * 2 ft
-02| Budget is Rs.4000
-03| It should serve minimum 2 variety of food
-04| Materials used should be of light weight
+01| Dimensions 1.5 ft * 1.5 ft * 2 ft.
+02| Budget is Rs.4000.
+03| It should serve minimum 2 variety of food.
+04| Materials used should be of light weight.
 
-### _Problem definition version 1.2_ : Design a portable automatic catering bot, which is clean and hygienic and is able to serve solid food items.
+### _Problem definition version 1.2_ : Design a portable automatic catering bot, which is clean and hygienic and is able to serve solid food items.The bot should be small with (1.5*1.5*2) ft dimensions, should be light weight and should serve minimum 2 variety of food and the budget should not exceed Rs.4000/-.
+
+## 1.5 Establish Functions
+_Step 1_:Prepare a list of design functions.
+
+Sl.No|Functions
+-----|-----------
+01|Sense the plate in which the food is served.
+02|Dispensing required quantity of food.
+03|Indication after completion.
+04|
