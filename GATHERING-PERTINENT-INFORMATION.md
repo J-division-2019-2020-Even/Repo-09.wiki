@@ -8,7 +8,9 @@ The catering service is facing shortage of labours for serving food for a weddin
 ### Existing solutions
 * There are bots which can move from one place to another by carrying the food items.
 * There are bots that use a robotic arm to collect the food and serve.
-* There are food dispensers available.
+* There are food dispensers available
+
+
 
 ### Components and Sub components required
 * Arduino UNO
