@@ -54,8 +54,8 @@ The dispenser can be freestanding on the ground, and taps water from an existing
 * Robotic hands often have built-in pressure sensors that tell the computer how hard the robot is gripping a particular object. This keeps the robot from dropping or breaking whatever it's carrying.
 
        Table 1:Information collected by various sources
-**SL.NO**|  **Components/Parts used**  |Mechanism/ Working principle identified    |Link     
----------|-----------------------------|-------------------------------------------|---------
+**SL.NO**|  **Components/Parts used**  |    Mechanism/ Working principle identified    |Link     
+---------|-----------------------------|-----------------------------------------------|---------
 1 | Arduino UNO | Programing the task to be performed |https://www.watelectronics.com/arduino-uno-board-tutorial-and-its-applications/ 
 2 | motion sensor| Move the bot to right amount |  https://science.howstuffworks.com/robot2.htm
 3 | keypad | Get input from user | https://electronics.howstuffworks.com/gadgets/other-gadgets/vending-machine-pictures.htm
