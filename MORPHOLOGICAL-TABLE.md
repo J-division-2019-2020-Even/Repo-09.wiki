@@ -1,3 +1,4 @@
+## Morphological Chart
 Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 ---------|------|------|------|------|
 Storing the food|In acrylic container| In steel container| In plastic container|In Paper container
@@ -6,3 +7,7 @@ Getting input|Voice detection|Pressing buttons of choice|Touch screen
 Dispensing the food| Using Conveyor Belt drive| Using spirals | Using robotic arm |Using sliding plates
 Interface|Display the message|Greet via voice | Blinking lights for greeting
 
+## Concept Generation
+Concept 1:
+![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/J_1003_Concept1.jpeg)
+           
