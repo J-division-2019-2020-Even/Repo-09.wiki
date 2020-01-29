@@ -10,4 +10,6 @@ Interface|Display the message|Greet via voice | Blinking lights for greeting
 ## Concept Generation
 Concept 1:
 ![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/J_1003_Concept1.jpeg)
+
+
            
