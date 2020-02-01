@@ -78,6 +78,8 @@ The dispenser can be freestanding on the ground, and taps water from an existing
 
  * https://www.edgefx.in/how-to-make-robotic-arm-along-working/
 
+ * https://www.norcalcompactors.net/how-conveyor-belts-work/
+
 DIY PROJECT REFERENCE
 
  * https://howtomechatronics.com/projects/diy-vending-machine-arduino-based-mechatronics-project/
