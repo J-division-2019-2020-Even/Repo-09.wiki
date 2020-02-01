@@ -7,9 +7,6 @@ Getting input|Voice detection|Pressing buttons of choice|Touch screen
 Dispensing the food| Using Conveyor Belt drive| Using spirals | Using robotic arm |Using sliding plates
 Interface|LCD Display Screen|Greet via voice(Speaker) | Blinking LED lights| Buzzer
 
-## Concept Generation
-Concept 1:
-![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/J_1003_Concept1.jpeg)
 
 
            
