@@ -10,7 +10,7 @@ Annapoorna catering services wants an automatic food catering bot for a wedding 
 ##                  Question and Answer
 
 Question                                      | Answer                   | Objective/Function/Constraint
-----------------------------------------------|------------------------|--------------------
+----------------------------------------------|-------------|-------------
 1.Should the bot be manual or automatic?|The bot should be automatic|Objective        
 2.Should the bot be fixed or portable?  |The bot should be portable|Objective
 3.What will be the cost of the bot?|The budget should not exceed Rs.4000|Constraint
