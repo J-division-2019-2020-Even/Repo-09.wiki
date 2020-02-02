@@ -13,3 +13,8 @@ Sl.NO|Function
 # 2.3 FUNCTIONAL CLUSTERING
 ![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/FUNCTION_C.png)
 
+##Sub Systems Identified
+1. Storing Unit
+2. Dispensing Unit
+3. Interface Unit
+
