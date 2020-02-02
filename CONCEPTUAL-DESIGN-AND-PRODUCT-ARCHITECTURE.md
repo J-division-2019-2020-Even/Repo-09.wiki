@@ -8,7 +8,7 @@ Sl.NO|Function
 5|Indication after process completion
 
 ## 2.2 FUNCTION TREE
-![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/FUNCTION_T.png)
+![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/FUNCTION_T.jpg)
 
 # 2.3 FUNCTIONAL CLUSTERING
 ![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/FUNCTION_CLUSTERING.png)
@@ -26,3 +26,5 @@ Sensing the plate|IR sensor|Inductive sensor| Ultrasonic sensor| Capacitive sens
 Getting input|Voice detection|Pressing buttons of choice|Touch screen
 Dispensing the food| Using Conveyor Belt drive| Using spirals | Using robotic arm |Using sliding plates
 Interface|LCD Display Screen|Greet via voice(Speaker) | Blinking LED lights| Buzzer
+
+
