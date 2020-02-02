@@ -37,4 +37,11 @@ Hygienic             |          |           |          |
 Portability          |          |           |          |
 +Score               |          |           |          |
 -Score               |          |           |          |
-Total                |          |           |          |
+Total                |          |           |          |              
+
+
+
+### JUSTIFICATION
+
+Concepts  |Objectives |Score Given |Justification 
+----------|-----------|------------|-------------
