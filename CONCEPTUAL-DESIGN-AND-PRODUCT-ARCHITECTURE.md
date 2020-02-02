@@ -1,4 +1,4 @@
-# ESTABLISHING FUNCTIONS
+## 2.1 ESTABLISHING FUNCTIONS
 Sl.NO|Function
 ----|------------
 1|Sense the plate 
