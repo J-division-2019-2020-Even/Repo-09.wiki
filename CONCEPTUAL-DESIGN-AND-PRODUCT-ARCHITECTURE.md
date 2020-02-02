@@ -8,7 +8,8 @@ Sl.NO|Function
 5|Indication after process completion
 
 ## 2.2 FUNCTION TREE
-![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/FUNCTION_T.jpg)
+
+![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/FUNCTION_T1.jpg)
 
 # 2.3 FUNCTIONAL CLUSTERING
 ![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/FUNCTION_CLUSTERING.png)
