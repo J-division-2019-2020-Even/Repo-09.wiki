@@ -7,7 +7,7 @@ Sl.NO|Function
 4|Dispensing required quantity of food
 5|Indication after process completion
 
-# FUNCTION TREE
+## 2.2 FUNCTION TREE
 ![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/FUNCTION_T.png)
 
 #FUNCTIONAL CLUSTERING
