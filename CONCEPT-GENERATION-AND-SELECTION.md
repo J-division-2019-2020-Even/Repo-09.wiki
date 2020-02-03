@@ -30,15 +30,15 @@ Sl.No. | Objectives  | Weightages
 
 # Pugh Chart 
 
-Pugh chart Objectives| Concept 1| Concept  2| Concept 3| Concept 4
----------------------|----------|-----------|----------|---------- 
-User - Friendly      |          |           |          |           
-Automatic            |          |           |          |           
-Hygienic             |          |           |          |
-Portability          |          |           |          |
-+Score               |          |           |          |
--Score               |          |           |          |
-Total                |          |           |          |              
+Pugh chart Objectives| Concept 1| Concept  2| Concept 3| Concept 4|Concept 5
+---------------------|----------|-----------|----------|----------|---------
+User - Friendly      |          |           |          |          |           
+Automatic            |          |           |          |          |           
+Hygienic             |          |           |          |          |
+Portability          |          |           |          |          |
++Score               |          |           |          |          |
+-Score               |          |           |          |          |
+Total                |          |           |          |          |    
 
 
 
