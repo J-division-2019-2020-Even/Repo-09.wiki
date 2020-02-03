@@ -49,14 +49,14 @@ Total                |    5     |   -3      |   0      |   -6     |   11
 Concepts  |Objectives   |Score Given |Justification| 
 ----------|-------------|------------|-------------|
 Concept 1        |            |             |
-|  |Automatic    |     +      |To be written|
-|  |Hygienic     |  +         |             |
+|  |Automatic    |     +      |IT is hygienic    |
+|  |Hygienic     |  +         |to store food.             |
 |  |Portability  |     -      |             |
 |  |User-Friendly|     0      |             |
 |  |   Cost      |     -      |             |
 Concept 2        
-|  | Automatic   |      +     |             |             
-|  | Hygienic    |     -      |             |
+|  | Automatic   |      +     | the serving            |             
+|  | Hygienic    |     -      |is automatic and saves time.            |
 |  |Portability  |     0      |             |
 |  |User-Friendly|     0      |             |
 |  |   Cost      |     -      |             |
@@ -67,14 +67,14 @@ Concept 2
 |  |User-Friendly|  Datum     |             |
 |  |  Cost       |  Datum     |             |
 Concept 4 |             |            |             |
-|  |  Automatic   |     0      |             |
-|  |  Hygienic    |     -      |             |
+|  |  Automatic   |     0      |It is movable           |
+|  |  Hygienic    |     -      | and easy to carry.            |
 |  | Portability  |     +      |             |
 |  | User-Friendly|     0      |             |
 |  |  Cost        |     -      |             |
 Concept 5 |             |            |             |
-|  | Automatic    |     +      |             |
-|  | Hygienic     |     0      |             |
-|  | Portability  |     +      |             |
-|  | User-Friendly|     0      |             |
+|  | Automatic    |     +      | AS it is             |
+|  | Hygienic     |     0      | automatic and portable           |
+|  | Portability  |     +      | it consumes very less            |
+|  | User-Friendly|     0      |time and  does its function.             |
 |  |  Cost        |     -      |             |
