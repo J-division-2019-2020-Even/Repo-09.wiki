@@ -23,10 +23,10 @@ Sl.NO|Function
 ## Morphological Chart
 Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 ---------|------|------|------|------|
-Storing the food|In acrylic container| In steel container| In plastic container|In Paper container
-Sensing the plate|IR sensor|Inductive sensor| Ultrasonic sensor| Capacitive sensor
-Getting input|Voice detection|Pressing buttons of choice|Touch screen
+Storing the food|In acrylic container ![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/Acrylic%20container.png)| In steel container ![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/Steel%20container.png)| In plastic container ![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/plastic%20container.png)|In Paper container ![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/paper%20container.png)
+Sensing the plate|IR sensor  ![](https://5.imimg.com/data5/PH/XF/MY-45321773/ir-sensor-module-for-arduino-2f-rasberry-pi-500x500.jpg)|Inductive sensor ![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/Inductive_sensor.png) | Ultrasonic sensor ![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/Ultrasonic_sensor.png)| Capacitive sensor ![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/Capacitive_sensor.png)
+Getting input|Voice detection ![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/voice%20detection%20sensor.png)|Pressing buttons of choice ![](https://cdn.sparkfun.com//assets/parts/2/6/2/9/09190-03-L.jpg)|Touch screen ![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/LCD%20SCREEN.png)
 Dispensing the food| Using Conveyor Belt drive| Using spirals | Using robotic arm |Using sliding plates
-Interface|LCD Display Screen|Greet via voice(Speaker) | Blinking LED lights| Buzzer
+Interface|LCD Display Screen ![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/LCD%20SCREEN.png)|Greet via voice(Speaker) | Blinking LED lights| Buzzer
 
 
