@@ -1,14 +1,15 @@
 ## Concept Generation
-Concept 1:
+### Concept 1:
 ![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/J_1003_Concept1.jpeg)
 
-Concept 2:
+### Concept 2:
 ![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/CONCEPT2.jpg)
 
-Concept 3:
+### Concept 3:
 
+![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/CONCEPT3.jpg)
 
-Concept 4:
+### Concept 4:
 
 
 
