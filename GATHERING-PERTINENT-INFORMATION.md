@@ -13,7 +13,7 @@ The catering service is facing shortage of labours for serving food for a weddin
 
 
 ### Components and Sub components required
-* Arduino UNO
+* Arduino UNO[*]
 
 Arduino is a single-board microcontroller meant to make the application more accessible which are interactive objects and its surroundings. 
 
@@ -70,6 +70,8 @@ The dispenser can be freestanding on the ground, and taps water from an existing
 10| connecting cables | Make electrical connections required | https://howtomechatronics.com/projects/diy-vending-machine-arduino-based-mechatronics-project/
 11| pressure sensors | Keep the bot from dropping the item it is carrying |  https://science.howstuffworks.com/robot2.htm
 ### REFERENCES:
+[*]  https://www.elprocus.com/arduino-basics-and-design/
+
 [1]  https://electronics.howstuffworks.com/gadgets/other-gadgets/vending-machine-pictures.htm
 
 [2]  https://science.howstuffworks.com/robot2.htm
