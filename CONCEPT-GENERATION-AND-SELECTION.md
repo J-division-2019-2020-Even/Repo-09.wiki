@@ -48,31 +48,33 @@ Total                |    5     |   -3      |   0      |   -6     |   11
 
 Concepts  |Objectives   |Score Given |Justification| 
 ----------|-------------|------------|-------------|
-Concept 1 | Automatic   |     +      |             |
-          | Hygienic    |     +      |             |
-          |Portability  |     -      |             |
-          |User-Friendly|     0      |             |
-          |   Cost      |     -      |             |
-Concept 2 | Automatic   |     +      |             |
-          | Hygienic    |     -      |             |
-          |Portability  |     0      |             |
-          |User-Friendly|     0      |             |
-          |   Cost      |     -      |             |
-Concept 3 |             |            |             |
-          | Automatic   |  Datum     |             |
-          | Hygienic    |  Datum     |             |
-          |Portability  |  Datum     |             |
-          |User-Friendly|  Datum     |             |
-          |   Cost      |  Datum     |             |
+Concept 1        |            |             |
+|  |Automatic    |     +      |To be written|
+|  |Hygienic     |  +         |             |
+|  |Portability  |     -      |             |
+|  |User-Friendly|     0      |             |
+|  |   Cost      |     -      |             |
+Concept 2        
+|  | Automatic   |      +     |             |             
+|  | Hygienic    |     -      |             |
+|  |Portability  |     0      |             |
+|  |User-Friendly|     0      |             |
+|  |   Cost      |     -      |             |
+   Concept 3 |             |            |             |
+|  | Automatic   |  Datum     |             |
+|  | Hygienic    |  Datum     |             |
+|  |Portability  |  Datum     |             |
+|  |User-Friendly|  Datum     |             |
+|  |  Cost       |  Datum     |             |
 Concept 4 |             |            |             |
-          | Automatic   |     0      |             |
-          | Hygienic    |     -      |             |
-          |Portability  |     +      |             |
-          |User-Friendly|     0      |             |
-          |   Cost      |     -      |             |
+|  |  Automatic   |     0      |             |
+|  |  Hygienic    |     -      |             |
+|  | Portability  |     +      |             |
+|  | User-Friendly|     0      |             |
+|  |  Cost        |     -      |             |
 Concept 5 |             |            |             |
-          | Automatic   |     +      |             |
-          | Hygienic    |     0      |             |
-          |Portability  |     +      |             |
-          |User-Friendly|     0      |             |
-          |   Cost      |     -      |             |
+|  | Automatic    |     +      |             |
+|  | Hygienic     |     0      |             |
+|  | Portability  |     +      |             |
+|  | User-Friendly|     0      |             |
+|  |  Cost        |     -      |             |
