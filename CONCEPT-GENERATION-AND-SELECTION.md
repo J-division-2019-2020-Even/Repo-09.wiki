@@ -25,6 +25,7 @@ Sl.No. | Objectives  | Weightages
 2      | Hygienic    | 8 
 3      | Portability | 7 
 4      |User-friendly| 6
+5      |Cost         | 4 
 
 
 
@@ -32,17 +33,46 @@ Sl.No. | Objectives  | Weightages
 
 Pugh chart Objectives| Concept 1| Concept  2| Concept 3| Concept 4|Concept 5
 ---------------------|----------|-----------|----------|----------|---------
-User - Friendly      |          |           |          |          |           
-Automatic            |          |           |          |          |           
-Hygienic             |          |           |          |          |
-Portability          |          |           |          |          |
-+Score               |          |           |          |          |
--Score               |          |           |          |          |
-Total                |          |           |          |          |    
+Automatic            |    +     |    +      |  Datum   |    0     |   +       
+Hygienic             |    +     |    -      |  Datum   |    -     |   0       
+Portability          |    -     |    0      |  Datum   |    +     |   +
+User-Friendly        |    0     |    0      |  Datum   |    0     |   0
+Cost                 |    -     |    -      |  Datum   |    -     |   -
++Score               |    17    |    9      |   0      |    7     |   16
+-Score               |    12    |   11      |   0      |   13     |   5
+Total                |    5     |   -3      |   0      |   -6     |   11 
 
 
 
 ### JUSTIFICATION
 
-Concepts  |Objectives |Score Given |Justification 
-----------|-----------|------------|-------------
+Concepts  |Objectives   |Score Given |Justification| 
+----------|-------------|------------|-------------|
+Concept 1 | Automatic   |     +      |             |
+          | Hygienic    |     +      |             |
+          |Portability  |     -      |             |
+          |User-Friendly|     0      |             |
+          |   Cost      |     -      |             |
+Concept 2 | Automatic   |     +      |             |
+          | Hygienic    |     -      |             |
+          |Portability  |     0      |             |
+          |User-Friendly|     0      |             |
+          |   Cost      |     -      |             |
+Concept 3 |             |            |             |
+          | Automatic   |  Datum     |             |
+          | Hygienic    |  Datum     |             |
+          |Portability  |  Datum     |             |
+          |User-Friendly|  Datum     |             |
+          |   Cost      |  Datum     |             |
+Concept 4 |             |            |             |
+          | Automatic   |     0      |             |
+          | Hygienic    |     -      |             |
+          |Portability  |     +      |             |
+          |User-Friendly|     0      |             |
+          |   Cost      |     -      |             |
+Concept 5 |             |            |             |
+          | Automatic   |     +      |             |
+          | Hygienic    |     0      |             |
+          |Portability  |     +      |             |
+          |User-Friendly|     0      |             |
+          |   Cost      |     -      |             |
