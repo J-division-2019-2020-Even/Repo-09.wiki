@@ -49,33 +49,33 @@ Total                |    5     |   -3      |   0      |   -6     |   11
 
 ### JUSTIFICATION
 
-Concepts  |Objectives   |Score Given |Justification| 
-----------|-------------|------------|-------------|
-Concept 1        |            |             |
+Concepts    |Objectives   |Score Given |Justification| 
+------------|-------------|------------|-------------|
+Concept 1          |            |             |
 |  |Automatic    |     +      |The bot serves Automatically on  user's choice             |
 |  |Hygienic     |  +         |It is hygienic and stores food in different compartments   |
 |  |Portability  |     -      |The bot is large and less portable as compared to Datum    |
 |  |User-Friendly|     0      |It is user-friendly                                        |
 |  |   Cost      |     -      |The cost may exceed more than that required for Datum      |
-Concept 2        
+Concept 2          
 |  | Automatic   |      +     | The serving is automatic and saves time. |             
 |  | Hygienic    |     -      | It is less hygienic as compared to Datum due to use of Conveyor Belt           |
 |  |Portability  |     0      | The bot is portable           |
 |  |User-Friendly|     0      | It is user friendly           |
 |  |   Cost      |     -      | It  costs more than that for Datum         |
-   Concept 3 |             |            |             |
+   Concept 3   |             |            |             |
 |  | Automatic   |  Datum     | The bot is Automatic            |
 |  | Hygienic    |  Datum     | The food is stored in hygienic way            |
 |  |Portability  |  Datum     | The bot is portable as it has light weight             |
 |  |User-Friendly|  Datum     | It is user friendly            |
 |  |  Cost       |  Datum     | It is cost-effective            |
-Concept 4 |             |            |             |
+Concept 4   |             |            |             |
 |  |  Automatic   |     0      |It is Automatic          |
 |  |  Hygienic    |     -      | It is less Hygienic as compared to Datum            |
 |  | Portability  |     +      | Easy to carry.           |
 |  | User-Friendly|     0      | It is user friendly           |
 |  |  Cost        |     -      | The cost for maintenance is high            |
-Concept 5 |             |            |             |
+Concept 5   |             |            |             |
 |  | Automatic    |     +      | It is  automatic and performs the task of serving in less time       |
 |  | Hygienic     |     0      | It is Hygienic.         |
 |  | Portability  |     +      | It is portable .          |
