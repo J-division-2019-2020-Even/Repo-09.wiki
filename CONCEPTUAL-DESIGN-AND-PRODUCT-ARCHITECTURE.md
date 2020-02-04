@@ -9,7 +9,7 @@ Sl.NO|Function
 
 ## 2.2 FUNCTION TREE
 
-![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/Function%20tree.png)
+![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/FUNCTION_T2.png)
 
 # 2.3 FUNCTIONAL CLUSTERING
 
