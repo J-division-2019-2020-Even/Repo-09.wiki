@@ -81,3 +81,7 @@ Concept 5   |             |            |             |
 |  | Portability  |     +      | It is portable .          |
 |  | User-Friendly|     0      |It is user-friendly.           |
 |  |  Cost        |     -      |It costs high.             |
+
+### Selected Design
+
+![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/CONCEPT5.jpg)
