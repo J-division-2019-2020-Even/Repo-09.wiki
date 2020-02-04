@@ -80,7 +80,7 @@ Concept 5   |             |            |             |
 |  | Hygienic     |     0      | It is Hygienic.         |
 |  | Portability  |     +      | It is portable .          |
 |  | User-Friendly|     0      |It is user-friendly.           |
-|  |  Cost        |     -      |It costs high.             |
+|  |  Cost        |     --      |It costs high.             |
 
 ### Selected Design
 
