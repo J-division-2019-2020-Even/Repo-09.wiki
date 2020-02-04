@@ -42,8 +42,8 @@ Portability          |    -     |    0      |  Datum   |    +     |   +
 User-Friendly        |    0     |    0      |  Datum   |    0     |   0
 Cost                 |    -     |    -      |  Datum   |    -     |   -
 +Score               |    17    |    9      |   0      |    7     |   16
--Score               |    12    |   11      |   0      |   13     |   5
-Total                |    5     |   -3      |   0      |   -6     |   11 
+-Score               |    12    |   11      |   0      |   13     |   9
+Total                |    5     |   -3      |   0      |   -6     |   7
 
 
 
