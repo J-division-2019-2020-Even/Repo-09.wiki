@@ -30,7 +30,7 @@ Observation from surveys        | Requirements
 1.Cost|The bot should be built within the given budget.
 2.No. of food items served|It should serve a minimum of 2 food items
 3.Bot size|The bot should be of lesser weight and portable.
-4.Materials used for storage|Materials must be non-toxic and light weight. 
+4.Materials used for storage|Materials must be non-toxic. 
 
 
 ## 1.3 Identifying Client's Objectives
@@ -56,10 +56,10 @@ Sl.No|Constraints
 01| Dimensions 1.5 ft * 1.5 ft * 2 ft.
 02| Budget is Rs.4000.
 03| It should serve minimum 2 variety of food.
-04| Materials used should be of light weight.
+04| Bot should not exceed 4 kg. 
 
 ### _Problem definition version 1.2_ : 
-Design a portable automatic catering bot, which is clean and hygienic,and user-friendly and is able to serve solid food items.The bot should be small with (1.5 * 1.5 * 2) ft dimensions, should be light weight and should serve minimum 2 variety of food and the budget should not exceed Rs.4000/-.
+Design a portable automatic catering bot, which is clean and hygienic,and user-friendly and is able to serve solid food items.The bot should be small with (1.5 * 1.5 * 2) ft dimensions, should not exceed 4 kg and should serve minimum 2 variety of food and the budget should not exceed Rs.4000/-.
 
 ## 1.5 Establish Functions
 _Step 1_:Prepare a list of design functions.
@@ -74,5 +74,5 @@ Sl.No|Functions
 06|Battery operated bot.
 
 ### _Problem Definition Version 1.3_ : 
-Design a portable automatic catering bot, which is clean and hygienic,and user-friendly and is able to serve solid food items.The bot should be small with (1.5 * 1.5 * 2) ft dimensions, should be light weight and should serve minimum 2 variety of food and the budget should not exceed Rs.4000/-. The bot should store the food in a right place , should sense the plate in which it has to serve and dispense the required quantity of food ,and after serving it has to give an indication that the food is served.
+Design a portable automatic catering bot, which is clean and hygienic,and user-friendly and is able to serve solid food items.The bot should be small with (1.5 * 1.5 * 2) ft dimensions, should not exceed 4 kg and should serve minimum 2 variety of food and the budget should not exceed Rs.4000/-. The bot should store the food in a right place , should sense the plate in which it has to serve and dispense the required quantity of food ,and after serving it has to give an indication that the food is served.
 
