@@ -16,7 +16,7 @@
 
 ### Concept 5:
 
-![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/CONCEPT5.jpg)
+![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/CONCEPT5.jpeg)
 
 
 ## Concept Selection 
@@ -84,4 +84,4 @@ Concept 5   |             |            |             |
 
 ### Selected Design
 
-![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/CONCEPT5.jpg)
+![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/CONCEPT5.jpeg)
