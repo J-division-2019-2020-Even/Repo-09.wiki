@@ -1,4 +1,68 @@
 # VIRTUAL IMPLEMENTATION
 
-Subsystem 1: Rotating plate (container)
+## Part 1: Rotating plate (container)
+
+### 3-D Model
+
+![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/container.png)
+
+### Circuit diagram
+
+
+
+### Flowchart
+
+
+
+
+
+## Part 2:Arm
+
+### 3-D Model
+
+
+
+### Circuit diagram
+
+
+
+
+### Flowchart
+
+
+
+## Part 3:Gripper
+
+### 3-D  Model
+
+
+
+
+### Circuit diagram
+
+
+
+### Flowchart
+
+
+
+
+
+
+## Part 4:Interface unit
+
+
+### 3-D Model
+
+
+
+
+### Circuit diagram
+
+
+
+
+
+### Flowchart
+
 
