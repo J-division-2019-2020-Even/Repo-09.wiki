@@ -40,6 +40,7 @@
 ## Part 3:Gripper
 
 ### 3-D  Model
+![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/GRIPPER_MODEL.png)
 
 
 
