@@ -45,6 +45,7 @@
 
 
 ### Circuit diagram
+![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/gripper_circuit.png)
 
 
 
