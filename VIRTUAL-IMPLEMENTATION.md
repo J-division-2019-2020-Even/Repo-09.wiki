@@ -23,6 +23,7 @@
 ## Part 2:Arm
 
 ### 3-D Model
+![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/arm_model.png)
 
 
 
