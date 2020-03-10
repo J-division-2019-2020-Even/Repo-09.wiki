@@ -74,3 +74,10 @@
 ### Flowchart
 
 
+
+COMPLETE 3 D MODEL
+
+COMPLETE CIRCUIT DIAGRAM
+![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/COMPLETE_CIRCUIT.png)
+
+COMPLETE FLOWCHART
