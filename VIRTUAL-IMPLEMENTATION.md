@@ -58,11 +58,9 @@
 
 
 ## Part 4:Interface unit
-![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/Interface_unit.jpg)
-
 
 ### 3-D Model
-
+![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/Interface_unit.jpg)
 
 
 
@@ -77,6 +75,7 @@
 
 
 COMPLETE 3 D MODEL
+![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/setup.jpg)
 
 COMPLETE CIRCUIT DIAGRAM
 ![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/COMPLETE_CIRCUIT.png)
