@@ -14,7 +14,7 @@ Sl.NO|Function
 
 # 2.3 FUNCTIONAL CLUSTERING
 
-![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/FUNCTION_CLUS.png)
+![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/F_C.png)
 
 ### Sub Systems Identified
 1. Storing Unit
