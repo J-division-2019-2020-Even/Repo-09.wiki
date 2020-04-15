@@ -10,7 +10,7 @@ Sl.NO|Function
 
 ## 2.2 FUNCTION TREE
 
-![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/FUNCTION_T2.png)
+![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/F_T.png)
 
 # 2.3 FUNCTIONAL CLUSTERING
 
@@ -18,7 +18,7 @@ Sl.NO|Function
 
 ### Sub Systems Identified
 1. Storing Unit
-2. Dispensing Unit
+2. Serving Unit
 3. Interface Unit
 
 ## Morphological Chart
