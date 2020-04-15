@@ -3,8 +3,9 @@ Sl.NO|Function
 ----|------------
 1|Sense the plate 
 2|Provide options for choosing between the food items
-3|Storing the two food items separately
-4|Dispensing required quantity of food
+3|providing option to choose the quantity
+3|Storing the two food items separately in rotating containers
+4|Serving required quantity of food based on users choice
 5|Indication after process completion
 
 ## 2.2 FUNCTION TREE
