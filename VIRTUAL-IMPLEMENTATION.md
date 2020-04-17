@@ -82,3 +82,5 @@ COMPLETE CIRCUIT DIAGRAM
 COMPLETE FLOWCHART
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/BOM.png)
+
+![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/m1.png)
