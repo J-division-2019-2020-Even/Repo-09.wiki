@@ -18,6 +18,10 @@
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/CONCEPT5.jpeg)
 
+### Concept 6:
+
+
+![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/concept_6.jpeg)
 
 ## Concept Selection 
 ###       Assigned weights to objectives
@@ -84,4 +88,4 @@ Concept 5   |             |            |             |
 
 ### Selected Design
 
-![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/CONCEPT5.jpeg)
+![](https://github.com/J-division-2019-2020-Even/Repo-09/blob/master/concept_6.jpeg)
